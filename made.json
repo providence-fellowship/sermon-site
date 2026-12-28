@@ -1,0 +1,1505 @@
+{
+ "base": "/",
+ "kit": "0.9.1",
+ "at": "2026-12-28T03:30:19+00:00",
+ "from": "5355f774a2",
+ "of": "46c846300eeb",
+ "sermons": {
+  "2018-10-15-the-life-of-christ": {
+   "as": "d77010ca8194",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-10-22-the-birth-of-christ": {
+   "as": "45d7325da005",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-10-29-the-clash-of-the-kingdoms": {
+   "as": "8516e6d8d804",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-11-04-sorrow-suffering-and-the-kingdom-of-god": {
+   "as": "5c3c75f44452",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-11-11-true-repentance": {
+   "as": "62cdd1331da4",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-11-18-the-spirit-filled-life": {
+   "as": "74b8659b4e92",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-11-25-wisdom-words": {
+   "as": "0e0b33a6aa55",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-12-02-when-temptation-calls": {
+   "as": "25cd58e728f6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-12-09-in-death-and-darkness": {
+   "as": "37a44beff5fd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-12-16-following-jesus": {
+   "as": "f5c995eebe07",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2018-12-30-faithfulness-to-god": {
+   "as": "e144511e6d3a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-01-06-entering-sabbath-rest": {
+   "as": "3413c0a1589b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-01-13-blessed-in-poverty-and-mourning": {
+   "as": "8c7243b2322b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-01-20-blessed-the-meek": {
+   "as": "68fab3148b1b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-01-27-blessed-in-hunger-and-thirst": {
+   "as": "1b4c5d0ac435",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-02-10-blessed-the-merciful": {
+   "as": "7cce5e72c4a6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-02-17-god-s-accepting-love": {
+   "as": "4d7b474eb7ba",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-02-24-blessed-the-pure-in-heart": {
+   "as": "9ee0b1ed0f61",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-03-03-blessed-the-peacemakers": {
+   "as": "6796584fac34",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-03-10-truth-and-love": {
+   "as": "1e2fa791e793",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-03-17-drastic-change": {
+   "as": "687eb6e9ca44",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-03-24-the-certainty-of-discipleship": {
+   "as": "1acedc826b83",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-03-31-the-demands-of-discipleship": {
+   "as": "003c450a3c03",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-04-07-the-lawlessness-of-anger": {
+   "as": "6f8a3d22789b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-04-14-taking-jesus-at-his-word": {
+   "as": "d8a6d19042e4",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-04-21-easter-service": {
+   "as": "70c03f4a78a5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-04-28-heaven-bound": {
+   "as": "81e0e1ddca77",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-05-05-living-by-faith": {
+   "as": "d7f3e8d58af6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-05-12-what-you-see-is-what-you-get": {
+   "as": "dcf4093929ef",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-05-19-enduring-discipleship": {
+   "as": "2f29f9f9644d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-05-26-new-identity": {
+   "as": "ac256999184f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-06-02-holy-reverence": {
+   "as": "0e3cafe8b971",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-06-09-come-and-drink": {
+   "as": "06c7d72ff7fb",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-06-16-the-heart-of-god": {
+   "as": "80b37abb5c32",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-06-23-the-better-covenant": {
+   "as": "c59090fe52b8",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-07-07-sovereign": {
+   "as": "8cee24f4f475",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-07-14-the-purity-of-the-gospel": {
+   "as": "795bc0ccee2f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-07-21-purity-of-the-church": {
+   "as": "14ac4ee3e103",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-07-28-know-god": {
+   "as": "00e36c26ac8b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-08-04-the-consequence-of-desire": {
+   "as": "085e6734adb3",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-08-11-the-honest-life": {
+   "as": "5e1e7bb1b831",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-08-18-love-perfected": {
+   "as": "74b36be9366a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-08-25-the-hidden-life": {
+   "as": "051ad32d962f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-09-03-the-lord-s-prayer": {
+   "as": "48a8b81dd0f4",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-09-08-what-to-do-and-how-not-to-do-it": {
+   "as": "5f3f4e03b7ab",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-09-15-in-time-of-need": {
+   "as": "54cf4c849472",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-09-22-if-christ-is-in-our-midst": {
+   "as": "e9bfe08878cc",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-09-29-judging-well": {
+   "as": "a7a20898d8f5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-10-06-our-great-need": {
+   "as": "a9096c23be7c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-10-13-the-way-of-life": {
+   "as": "b81625ea37a6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-10-27-vision-of-glory": {
+   "as": "4ca5a5673e4f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-11-03-in-our-wondering": {
+   "as": "6240eda6e491",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-11-17-in-the-presence-of-jesus": {
+   "as": "7c47dc0b99d4",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-11-24-in-the-fellowship-of-christ": {
+   "as": "c4a2219f0c34",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-12-01-living-hope": {
+   "as": "f0c490ec12e2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-12-08-shouts-of-joy": {
+   "as": "4afb48828a9d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-12-15-the-dawn-of-peace": {
+   "as": "daee5fa9e1de",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2019-12-22-love": {
+   "as": "f575f38a7463",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-01-05-a-remarkable-faith": {
+   "as": "58bd654921dd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-01-12-between-two-worlds": {
+   "as": "e7dd7c2693ee",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-01-19-when-jesus-comes-around": {
+   "as": "6488dc0f7ea6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-01-26-who-is-jesus": {
+   "as": "da5d00d0daae",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-02-02-when-jesus-calls": {
+   "as": "c08e52376a5b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-02-09-trust-the-lord-in-and-out-of-season": {
+   "as": "ea1dc3075d37",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-02-16-the-great-need": {
+   "as": "c4c1a3ad7c40",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-02-23-may-the-lord-keep-you": {
+   "as": "a414cc193e30",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-03-01-the-call-of-discipleship": {
+   "as": "afaae583c7a5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-03-08-sons-of-thunder": {
+   "as": "873539f25f19",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-03-15-the-pathways-of-discipleship": {
+   "as": "97b6706185cf",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-03-21-when-all-is-lost": {
+   "as": "0edb46568a05",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-03-28-god-s-great-supply": {
+   "as": "82523ec8ae0f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-04-05-behold-the-man-whose-name-is-branch": {
+   "as": "9bdacc375425",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-04-11-the-salvation-of-the-lord": {
+   "as": "b4c550100b82",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-04-18-the-blessed-life": {
+   "as": "b8f74970d302",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-04-26-the-helper-has-come": {
+   "as": "ca23804b65e8",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-05-03-serve-him": {
+   "as": "382d39f61c19",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-05-09-the-exodus-of-god-s-people": {
+   "as": "a713fb796e55",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-05-17-christ-centered-community": {
+   "as": "5683e49ee828",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-05-24-false-discipleship": {
+   "as": "2ad7d1f877f8",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-06-07-spiritual-strength": {
+   "as": "c4fb237327ee",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-06-21-christian-families": {
+   "as": "58978bd86812",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-08-09-the-instruction-of-the-lord": {
+   "as": "b6123301fdce",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-08-23-who-do-you-love": {
+   "as": "4fa6f82de853",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-08-30-the-discouraged-disciple": {
+   "as": "9f7be17ce727",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-09-06-the-urgency-of-community": {
+   "as": "b3bca6256bcc",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-09-13-the-present-kingdom": {
+   "as": "933af2a6cf6d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-09-20-life-together": {
+   "as": "788bdde0e556",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-09-27-the-rest-found-in-jesus": {
+   "as": "ee23b9a1c7cb",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-10-04-what-s-in-the-heart": {
+   "as": "ff72cb0af191",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-10-11-family-life": {
+   "as": "7e0bc2a65edd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-10-18-the-seed-of-the-kingdom": {
+   "as": "f993f6642056",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-10-25-the-wheat-and-the-tares": {
+   "as": "660e827e0ffe",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-11-01-the-smallness-of-the-kingdom": {
+   "as": "a1e256c1b108",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-11-15-for-all-our-needs": {
+   "as": "e877bed5ace2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-11-22-jesus-ever-present": {
+   "as": "5b35c73b7b5f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-11-29-love-one-another": {
+   "as": "4b71015d10fd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-12-13-fear-not": {
+   "as": "ed3a3ac18d1b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2020-12-20-our-hope": {
+   "as": "c0f0d8b69e13",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-01-03-consider-jesus": {
+   "as": "d0fec6253421",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-01-10-the-heart-of-man": {
+   "as": "def6458281ac",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-01-17-undeniable-faith": {
+   "as": "ef43eb269398",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-01-31-on-this-rock": {
+   "as": "6fdd59ac0f8f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-02-07-power-of-the-blood": {
+   "as": "3322b2762c7c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-02-14-church-membership": {
+   "as": "96b5920da14e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-02-21-the-suffering-messiah": {
+   "as": "33d18481afd5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-02-28-jesus-on-the-mountain": {
+   "as": "baeb7826b796",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-03-07-true-greatness": {
+   "as": "11e33305272f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-03-14-god-s-kind-of-love": {
+   "as": "94264afec5f2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-03-21-unity-in-holiness": {
+   "as": "856f5a8ee5cb",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-04-04-the-call-of-the-kingdom": {
+   "as": "fb1e6cb2a2ed",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-04-11-the-pursuit-of-godliness": {
+   "as": "07cc85fdb7b9",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-04-18-the-escape-from-ungodliness": {
+   "as": "2be000e8637e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-04-25-save-us": {
+   "as": "eeb22b0f2c48",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-05-02-the-beginning-of-the-end": {
+   "as": "6c598b527ed1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-05-09-unavoidable-tribulation": {
+   "as": "9cb1b3ee3db0",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-05-16-be-ready": {
+   "as": "acb41025c0da",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-05-30-laboring-for-the-lord": {
+   "as": "6a1ac4dfba64",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-06-06-baptism": {
+   "as": "2698c62a13b5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-06-13-pray": {
+   "as": "cadc5db1f2bd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-06-20-if-not-for-grace": {
+   "as": "c05e4ebf7a52",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-06-27-the-scandal-of-the-gospel": {
+   "as": "02a4592444a5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-07-04-a-soul-at-rest": {
+   "as": "a013ed54d01a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-07-11-god-is-able": {
+   "as": "c7f072fe4ff4",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-07-25-give-thanks": {
+   "as": "d4627c4e3787",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-08-01-the-city-of-god": {
+   "as": "250e56e566b0",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-08-08-evil-of-idleness": {
+   "as": "d9eee7f765bd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-08-15-be-the-hands": {
+   "as": "d0078dda2054",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-08-22-when-following-jesus-gets-messy-and-difficult": {
+   "as": "06f94b00cf47",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-09-05-following-jesus-together": {
+   "as": "a3fdc33bc622",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-09-12-the-gospel-is-enough": {
+   "as": "653c055af0a5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-09-19-a-fool-s-errand": {
+   "as": "f078cf8796a1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-09-26-the-ancient-church": {
+   "as": "b28cf1ed66fe",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-10-03-church-leaders": {
+   "as": "3fdaa099c1e7",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-10-10-the-lord-reigns": {
+   "as": "5703c32e1266",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-10-17-jesus-knows-you": {
+   "as": "79ea34256685",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-10-24-the-heart-of-the-matter": {
+   "as": "564ba01684a8",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-10-31-god-s-perfect-plan": {
+   "as": "54d086d235a7",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-11-07-the-humble-and-suffering-church": {
+   "as": "435a1ec95df1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-11-14-a-single-minded-pursuit-of-godliness": {
+   "as": "311bfaaf7e05",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-11-21-when-we-fight": {
+   "as": "23ab938c424e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-11-28-shout-to-the-lord": {
+   "as": "741fa06f09d4",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-12-05-god-of-peace": {
+   "as": "4c738eba35a3",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-12-12-why-we-wait": {
+   "as": "0cdf25d71e9b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2021-12-26-jesus-wept": {
+   "as": "21a73e8af1dc",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-01-02-seeking-the-lord": {
+   "as": "8f222d5411d2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-01-09-lord-of-all": {
+   "as": "cff3a0344c67",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-01-16-pro-abundant-life": {
+   "as": "02ac1cd45c88",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-01-23-god-s-antidote": {
+   "as": "a3ba277971d9",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-01-30-our-great-pilgrimage": {
+   "as": "b0d174355cdf",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-02-13-flourishing-well": {
+   "as": "c88f1ad98c7d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-02-20-loving-well": {
+   "as": "d8c5951414df",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-03-06-god-s-kind-of-love": {
+   "as": "db9a7f7bb111",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-03-13-godly-leadership": {
+   "as": "7a4cc001f355",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-03-20-the-victory-of-losing": {
+   "as": "85cd42bc6f2a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-03-27-desiring-god": {
+   "as": "266c069d2cd3",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-04-03-knowing-jesus": {
+   "as": "6171eeb319bf",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-04-10-a-well-ordered-church": {
+   "as": "79307be3bb3d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-04-17-jesus-lord-and-savior": {
+   "as": "35e4594ba1e2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-04-24-guest-speaker": {
+   "as": "0e80789d8977",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-05-01-the-feast-of-christ": {
+   "as": "137432d8443d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-05-15-spiritual-gifts": {
+   "as": "d63ce793853f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-05-22-body-of-christ": {
+   "as": "b1df083249c9",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-05-29-love-is-the-christian-way": {
+   "as": "178815a38462",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-06-05-spiritual-gifts": {
+   "as": "84e3201e77be",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-06-12-be-reminded": {
+   "as": "38a014b2b78a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-06-19-look-to-the-father": {
+   "as": "47f5b7aaf015",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-06-26-without-the-resurrection": {
+   "as": "2fdb03601555",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-07-10-sure-victory": {
+   "as": "e0929b537f8a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-07-31-living-forever": {
+   "as": "587d3c975bf3",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-08-14-the-prize-of-the-resurrection": {
+   "as": "29b17e2f1193",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-08-21-keep-your-soul": {
+   "as": "4d73a54751d5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-08-28-are-you-a-giver": {
+   "as": "4206fbb3ee1c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-09-04-holding-on-well": {
+   "as": "063786480f50",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-09-11-in-the-presence-of-the-lord": {
+   "as": "a648c1c95dd0",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-09-25-genuine-faith": {
+   "as": "5d9098a419cd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-10-02-entering-the-uniqueness-of-god": {
+   "as": "71502954bfdf",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-10-09-letters-from-jesus": {
+   "as": "7d201c2ed492",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-10-16-kingdom-labor-to-the-church-in-ephesus": {
+   "as": "92e725a87f53",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-10-23-kingdom-suffering-to-the-church-in-smyrna": {
+   "as": "16ce116263c5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-10-30-kingdom-devotion-the-letter-to-the-church-of-pergamum": {
+   "as": "6098f3d3c656",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-11-06-kingdom-purity-to-the-church-in-thyatira": {
+   "as": "353d6a91d2ca",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-11-13-kingdom-passion": {
+   "as": "b3c55c232c04",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-11-20-thanksgiving": {
+   "as": "05184431cc16",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-11-27-planning-life-wisely": {
+   "as": "7f6a27679536",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-12-04-do-you-believe-in-christmas": {
+   "as": "3b307bbe395b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-12-11-bold-expectations": {
+   "as": "2fcf1fbfc222",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2022-12-18-christmas-peace": {
+   "as": "02f4c1968146",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-01-01-jesus-our-peace": {
+   "as": "a9449771cd3c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-01-08-following-jesus-together": {
+   "as": "9379a00fd329",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-01-15-patient-endurance": {
+   "as": "0e3a4d66f9b6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-01-22-rejected-by-christ": {
+   "as": "9fb62ca30241",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-02-12-servants-and-sacrifice": {
+   "as": "5e329984f353",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-02-19-financial-generosity": {
+   "as": "d3ef9da437fd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-03-05-the-devoted-follower": {
+   "as": "bdb1e9f263ab",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-03-19-inescapable-christ-part-1": {
+   "as": "7313e3cf089d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-03-19-inescapable-christ-part-2": {
+   "as": "cc0581c9d952",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-03-26-gospel-proclamation": {
+   "as": "5b6f0b7b0647",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-04-02-the-ever-present-god": {
+   "as": "71a772d467c2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-04-09-do-you-believe": {
+   "as": "d96734526957",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-04-16-what-s-most-important": {
+   "as": "ff44294f9755",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-04-23-silence-in-the-heavens": {
+   "as": "1fb169189637",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-05-07-the-seven-trumpets-part-1": {
+   "as": "6dcc5aed9a64",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-05-14-the-seven-trumpets-part-2": {
+   "as": "1ebb74b62af7",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-05-21-the-word-lives-forever": {
+   "as": "b793557fea66",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-05-28-following-godly-leadership": {
+   "as": "9991268e3f2f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-06-04-god-s-everlasting-love": {
+   "as": "cd5212a18eca",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-06-11-the-two-witnesses": {
+   "as": "4055bfbe11ee",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-06-18-the-glorious-end": {
+   "as": "5edcab466445",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-06-25-the-prayer-of-faith": {
+   "as": "9756e6d03a9c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-07-09-stress-the-tyranny-of-the-urgent": {
+   "as": "2a64ca942cad",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-07-16-god-s-great-story": {
+   "as": "6a1ead0a45b1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-07-23-kingdom-clarity": {
+   "as": "dbfaa97361c2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-08-13-genuine-repentance": {
+   "as": "6778ec563d01",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-08-20-the-miracle-of-baptism": {
+   "as": "bf31da46bc97",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-08-27-thorny-treasures": {
+   "as": "682d9784da6d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-09-10-the-great-deception-part-1": {
+   "as": "81a197e64940",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-09-10-the-great-deception-part-2": {
+   "as": "8aa1ae7785d5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-09-17-our-greatest-desire": {
+   "as": "09438b47489f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-09-24-a-god-pleasing-walk": {
+   "as": "98c60b2f7202",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-10-01-evangelism-101": {
+   "as": "c2ea300f2486",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-10-08-on-the-mountain-of-god": {
+   "as": "470ca19deaf7",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-10-15-walk-by-faith-not-by-sight": {
+   "as": "fece97640962",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-10-22-a-divine-warning": {
+   "as": "dbffb55407b0",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-10-29-happy-is-the-man": {
+   "as": "1bc0481e4b67",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-11-05-a-divine-warning-pt-2": {
+   "as": "831856c65791",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-11-12-god-and-his-word": {
+   "as": "ee1adf213105",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-11-19-always-give-thanks": {
+   "as": "a9a4e9191056",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-11-26-rest-in-jesus": {
+   "as": "85eb0af9dc9f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-12-03-the-gift-of-salvation": {
+   "as": "e8342086b583",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-12-10-the-gift-of-truth": {
+   "as": "133b3603bc63",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-12-17-the-gift-of-calling": {
+   "as": "0260e4083df6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2023-12-24-the-gift-of-tender-mercy": {
+   "as": "642e519b1386",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-01-07-the-gospel-of-grace": {
+   "as": "533d10bb65d6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-01-14-love-and-war": {
+   "as": "324dd60dd59f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-01-21-bearing-burdens": {
+   "as": "60f776ce0abd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-01-28-sowing-and-reaping": {
+   "as": "6769627b33b1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-02-04-the-linchpin-of-love": {
+   "as": "aea9697347d6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-02-11-life-together-revisited": {
+   "as": "33f3bebdb5a1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-02-18-authenticating-your-identity": {
+   "as": "f719bcafe14e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-02-25-the-true-vine": {
+   "as": "82ee971d515c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-03-03-the-fruit-of-genuine-love": {
+   "as": "49c168797259",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-03-11-genuine-zeal": {
+   "as": "31f3fadfda26",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-03-17-love-your-enemies": {
+   "as": "80d68843dd29",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-03-24-a-king-like-no-other": {
+   "as": "fe8739c72f03",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-03-31-easter-cause-for-weeping": {
+   "as": "68a9240d2224",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-04-07-the-finished-wrath-of-god": {
+   "as": "2f6913d59d44",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-04-15-a-resurrection-like-his": {
+   "as": "13c19f0b0fc8",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-04-22-a-life-worth-commending": {
+   "as": "528fbe30051d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-04-29-sing-for-he-has-conquered": {
+   "as": "006eaec6286a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-05-05-the-realized-wrath-of-god": {
+   "as": "5eab417741cc",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-05-14-the-great-prostitute": {
+   "as": "5e87c168b8c2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-05-20-hallelujah": {
+   "as": "39e826ade66d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-05-28-the-marriage-supper-of-the-lamb": {
+   "as": "3fd5a7d9e425",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-06-02-the-faith-that-overcomes-fear": {
+   "as": "005c522a7862",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-06-11-psalm-22": {
+   "as": "793f1d28cb62",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-06-17-psalm-51": {
+   "as": "93431ef91b13",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-07-08-the-deliverance-of-god": {
+   "as": "3c78e72ea725",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-07-08-the-pilgrims-pursuit": {
+   "as": "af091c7cec89",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-07-16-psalm-1-revisited": {
+   "as": "aa8fd385c2a8",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-07-25-praise-the-lord": {
+   "as": "6c8462eb878c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-08-01-when-surrounded-by-evil": {
+   "as": "638a2f927fa6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-08-05-happy-home": {
+   "as": "201620e01776",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-08-12-blessed-are-the-eyes-that-see": {
+   "as": "b2230eaa8419",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-08-19-joseph-a-vessel-of-grace": {
+   "as": "54b460daa6fa",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-08-26-lasting-motivation-for-ministry": {
+   "as": "594f3227e5e1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-09-02-the-horse-and-it-s-rider": {
+   "as": "0c84e832108c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-09-11-birds-of-prey": {
+   "as": "7c7d7fdbda0d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-09-16-the-lord-my-helper": {
+   "as": "4307d5823d4d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-09-22-the-good-portion": {
+   "as": "208b5442654e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-09-30-nothing-lasts-forever": {
+   "as": "caf03de90eb2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-10-07-the-thousand-year-reign-of-christ": {
+   "as": "459e2ea088d1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-11-05-treasuring-the-knowledge-of-christ": {
+   "as": "5000240a14e1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-11-12-making-every-effort": {
+   "as": "a0836e1d2bb2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-11-25-reminding-you-always": {
+   "as": "1f5e8327cbb3",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-11-25-the-source-of-truth": {
+   "as": "9175adf93cfc",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-12-09-false-teachers-a-certain-destruction": {
+   "as": "02f06991ea2a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2024-12-30-a-needed-reminder": {
+   "as": "2d57c0696e6a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-01-05-pray-always": {
+   "as": "cc5f4a644431",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-01-12-all-things-new": {
+   "as": "e28c955704d9",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-01-19-while-you-wait": {
+   "as": "4bd726f66f87",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-01-26-the-very-very-end": {
+   "as": "bf3f5be5d371",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-02-02-a-right-response": {
+   "as": "fd6b900c16cd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-02-09-the-daunting-task-of-the-great-commission": {
+   "as": "71c943fbaa4d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-02-16-the-harvest-of-the-lord": {
+   "as": "0a3f3ce1af9b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-02-23-the-story-of-the-spirit": {
+   "as": "b8f778af1240",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-03-02-the-coming-kingdom": {
+   "as": "9f5653e030fb",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-03-09-waiting-for-the-lord-s-promise": {
+   "as": "d7eafe196e02",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-03-19-god-s-glorious-love": {
+   "as": "97f45b19cafe",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-03-30-the-day-of-pentecost": {
+   "as": "92b7f8afcb4b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-04-06-pay-attention": {
+   "as": "13937dc2ab7e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-04-13-the-glorious-plan-of-god-s-redemption": {
+   "as": "ea8e651cba87",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-04-20-easter-freedom": {
+   "as": "db191f12146d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-04-27-jesus-our-rest": {
+   "as": "1dbd0848cda6",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-05-04-look-out": {
+   "as": "6c86f9b49985",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-05-11-like-a-child": {
+   "as": "81ae817066c2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-05-18-the-son-of-david": {
+   "as": "9c20ebb4339f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-05-25-true-freedom": {
+   "as": "927ec8dcaa23",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-06-01-the-pierced-heart": {
+   "as": "ff3ae5dc3533",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-06-08-devoted": {
+   "as": "0e794a2a721a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-06-15-changed": {
+   "as": "b27ad31d346e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-06-22-look-up": {
+   "as": "e627713f928e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-06-29-faithful-evangelism": {
+   "as": "cbfd0f3625de",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-07-06-steadfast-boldness": {
+   "as": "5286021ff1ac",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-07-13-sovereign": {
+   "as": "cb9fdb21b759",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-07-20-church-people": {
+   "as": "49b64baaebbc",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-07-27-pseudo-church": {
+   "as": "5a30423a5dab",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-08-03-the-gap": {
+   "as": "91ea49535a4f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-08-10-bless-the-lord": {
+   "as": "4f934f2438d5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-08-17-marriage-the-good-life": {
+   "as": "e355b9a66c3d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-08-24-the-almost-disciple": {
+   "as": "ea920c026704",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-09-07-resistance": {
+   "as": "050749c15b3d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-09-16-true-religion": {
+   "as": "39cf2de9cfe7",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-09-21-in-house-priorities": {
+   "as": "5d9395d275cb",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-09-28-who-constrains-you": {
+   "as": "a424207b9e6f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-10-05-grace-power": {
+   "as": "3e29d29da8a5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-10-12-the-gospel-according-to-abraham": {
+   "as": "8e766b200f92",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-10-19-the-king-s-companions": {
+   "as": "d4000074c0e7",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-10-26-what-has-the-power-to-move-you": {
+   "as": "04d986aac69c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-11-02-the-gospel-according-to-joseph": {
+   "as": "b0d8652a6241",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-11-12-the-god-who-promises": {
+   "as": "f0566600b75c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-11-16-don-t-slow-down": {
+   "as": "05f7bee2403c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-11-30-fixed-faith": {
+   "as": "5f8951ebae0e",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-11-30-thanksgiving": {
+   "as": "b62afd601bf5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-12-07-the-magnificat": {
+   "as": "76926bc33c9d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-12-14-the-magnificat-part-ii": {
+   "as": "af58aa2b58c2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-12-21-the-magnificat-part-iii": {
+   "as": "6c41e4d611e0",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2025-12-28-the-secret-of-contentment": {
+   "as": "acf03b33abef",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-01-04-our-christian-hope": {
+   "as": "49c2e26cae28",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-01-11-a-savior-unseen": {
+   "as": "cf79e1dc56df",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-01-18-speaking-the-truth": {
+   "as": "ecf372179c2c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-01-25-according-to-god-s-plan": {
+   "as": "86547b687377",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-02-01-the-greatness-of-god": {
+   "as": "75636fe7db9d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-02-08-following-where-he-leads": {
+   "as": "305918d658f5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-02-15-the-greatness-of-god-s-grace": {
+   "as": "1fde6fbb647b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-02-22-characteristics-of-mature-disciples": {
+   "as": "f513231afbb1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-03-01-after-conversion": {
+   "as": "168e736829ad",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-03-08-a-house-for-the-lord": {
+   "as": "3dfdb4489290",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-03-15-confidence-in-the-gospel": {
+   "as": "4ee62d2537cc",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-03-22-the-same-thing": {
+   "as": "a3557688ee9f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-03-29-the-faithfull-overseer": {
+   "as": "96f7771c29c9",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-04-05-a-resurrection-story": {
+   "as": "76a7850d722b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-04-12-a-savior-from-sins": {
+   "as": "e25edb41096c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-04-19-to-fear-god": {
+   "as": "368f8c09f5f8",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-04-26-a-special-sermon-for-children": {
+   "as": "849afe624058",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-05-03-the-praying-life": {
+   "as": "5857ed53604d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-05-17-a-holy-life": {
+   "as": "38ccde5111c2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-05-24-the-good-news-for-all": {
+   "as": "579d79019700",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-05-31-the-debt-of-love": {
+   "as": "d960eb26ed43",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-06-07-jesus-is": {
+   "as": "c69801527bdd",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-06-14-life-in-the-spirit": {
+   "as": "c464bb058708",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-06-21-what-you-leave-behind": {
+   "as": "32622f95638b",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-06-28-people-of-the-promises": {
+   "as": "b093e1ef0fe0",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-07-05-following-jesus-together": {
+   "as": "7284d4cc8dab",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-07-12-the-wisdom-of-god": {
+   "as": "a6f0444e93c5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-07-19-earnest-prayer": {
+   "as": "52ed69f78046",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-07-26-the-mercies-of-god": {
+   "as": "8ce8f8b4d90c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-08-02-the-tested-heart": {
+   "as": "b7288d4d7b63",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-08-16-spiritual-leadership": {
+   "as": "307955ab2f56",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-08-23-proclaiming-christ": {
+   "as": "535bfbc1833c",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-08-30-biblical-relationships": {
+   "as": "bdf63421cfd1",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-09-13-turning-to-god": {
+   "as": "f25accf6aefb",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-09-20-a-good-response": {
+   "as": "dc78374c25c5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-09-27-speak-the-truth": {
+   "as": "2fdc470cac1a",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-10-04-speak-the-truth-part-2": {
+   "as": "5a2a05dccfba",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-10-11-going-onward": {
+   "as": "5958f834a712",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-10-18-disordered-love-of-money": {
+   "as": "3b6d27176635",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-11-01-the-god-who-is-able": {
+   "as": "c8fa3307d3ac",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-11-08-the-people-of-god": {
+   "as": "d45978bd03b2",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-11-15-when-christians-disagree": {
+   "as": "16a833a2715d",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-11-22-give-thanks": {
+   "as": "de5da83a88c5",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-11-29-jesus-hope-of-nations": {
+   "as": "c31cd5321442",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-12-13-the-blessing-of-peace": {
+   "as": "509f522ffdfa",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-12-20-joy": {
+   "as": "4722d8433c7f",
+   "since": "2026-12-25T21:58:26+00:00"
+  },
+  "2026-12-27-biblical-friendship": {
+   "as": "7f9b385a44ae",
+   "since": "2026-12-28T03:30:22+00:00"
+  }
+ }
+}
